@@ -2,4 +2,4 @@
 
 Building Physical AI systems.
 
-[Site](https://nissan-dutta.github.io) · [X](https://x.com/Nissan__Dutta) · [LinkedIn](https://www.linkedin.com/in/nissan-dutta)
+[Site](https://nissan-dutta.github.io) · [X](https://x.com/Nissan__Dutta) · [LinkedIn](https://www.linkedin.com/in/nissan-dutta) · [Image credits](CREDITS.md)
